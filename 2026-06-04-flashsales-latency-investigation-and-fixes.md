@@ -41,3 +41,9 @@ That combination made the trace look like a long service chain, when the dominan
 - Watch p95/p99 latency after the pool and timeout changes land.
 - Keep the worker isolated if more background load is added later.
 - If burst traffic grows again, revisit pool sizing and downstream timeout budgets together instead of tuning them independently.
+
+## Follow-up update
+
+- Switched the Helm defaults for `inventoryLockMode` to `optimistic` after confirming the current pessimistic reserve path still exposes lock-wait tail latency in trace logs.
+- Added a repo-level rule in `AGENT.md` that flashsale changes should be mirrored in `docs/wiki`, and that ADRs should be mirrored into `docs/wiki/adrs`.
+- Added a wiki harness page plus ADR mirrors so the wiki can act as the operational narrative for both changes and architecture decisions.
