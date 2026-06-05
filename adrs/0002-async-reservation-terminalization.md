@@ -60,11 +60,11 @@ ADR 0001 已经去掉了一次同步商品查询，并把默认锁模式切到 `
 
 ## 相关变更
 
-- `flashsale/order-service/queue.py`
-- `flashsale/order-service/app/service.py`
-- `flashsale/order-service/app/repositories.py`
-- `flashsale/order-service/app/repository_postgres.py`
-- `flashsale/order-service/app/repository_postgres_terminalization.py`
-- `flashsale/product-service/app/main.py`
-- `flashsale/product-service/app/service.py`
-- `flashsale/product-service/app/repositories.py`
+- `application/flashsale/order-service/queue.py`
+- `application/flashsale/order-service/app/service.py`
+- `application/flashsale/order-service/app/repositories.py`
+- `application/flashsale/order-service/app/repository_postgres.py`
+- `application/flashsale/order-service/app/repository_postgres_terminalization.py`
+- `application/flashsale/product-service/app/main.py`
+- `application/flashsale/product-service/app/service.py`
+- `application/flashsale/product-service/app/repositories.py`

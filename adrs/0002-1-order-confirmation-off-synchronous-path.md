@@ -44,10 +44,10 @@ ADR 0002 已经把 reservation 的 `confirm / cancel` 从同步下单路径里�
 
 ## 相关变更
 
-- `flashsale/order-service/app/application/create_order_use_case.py`
-- `flashsale/order-service/app/application/process_terminalization_task_use_case.py`
-- `flashsale/order-service/app/adapters/order_postgres_unit_of_work.py`
-- `flashsale/order-service/app/entrypoints/http_api.py`
-- `flashsale/order-service/tests/unit/test_order_lifecycle.py`
-- `flashsale/order-service/tests/interagtion/order_compose_integration.py`
-- `flashsale/scripts/integration_test_support.py`
+- `application/flashsale/order-service/app/application/create_order_use_case.py`
+- `application/flashsale/order-service/app/application/process_terminalization_task_use_case.py`
+- `application/flashsale/order-service/app/adapters/order_postgres_unit_of_work.py`
+- `application/flashsale/order-service/app/entrypoints/http_api.py`
+- `application/flashsale/order-service/tests/unit/test_order_lifecycle.py`
+- `application/flashsale/order-service/tests/interagtion/order_compose_integration.py`
+- `application/flashsale/scripts/integration_test_support.py`

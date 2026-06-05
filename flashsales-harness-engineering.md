@@ -28,12 +28,12 @@ This page is the wiki-facing operational guide for the flashsales workload.
 Preferred checks for flashsales changes:
 
 ```bash
-bash ./flashsale/scripts/e2e-smoke.sh
+bash ./application/flashsale/scripts/e2e-smoke.sh
 make concurrency-smoke
 make concurrency-hotspot-10tps
 make concurrency-baseline
 make concurrency-hotspot
-python3 ./flashsale/perf/python/consistency_harness.py
+python3 ./application/flashsale/perf/python/consistency_harness.py
 ```
 
 ## What To Watch In Grafana

@@ -45,18 +45,18 @@ ADR 0002 和 ADR 0002-1 已经把最重的同步尾段从 `POST /orders` 的前�
 
 ## 相关变更
 
-- `flashsale/order-service/app/main.py`
-- `flashsale/order-service/app/entrypoints/http_api.py`
-- `flashsale/order-service/app/entrypoints/worker_main.py`
-- `flashsale/order-service/app/db_pool.py`
-- `flashsale/order-service/app/adapters/order_postgres_repository.py`
-- `flashsale/order-service/app/adapters/terminalization_task_postgres_repository.py`
-- `flashsale/order-service/app/adapters/order_postgres_unit_of_work.py`
-- `flashsale/product-service/app/db_pool.py`
-- `flashsale/product-service/app/locking/inventory.py`
-- `flashsale/product-service/app/repositories.py`
-- `flashsale/user-service/app/db_pool.py`
-- `flashsale/user-service/app/repositories.py`
+- `application/flashsale/order-service/app/main.py`
+- `application/flashsale/order-service/app/entrypoints/http_api.py`
+- `application/flashsale/order-service/app/entrypoints/worker_main.py`
+- `application/flashsale/order-service/app/db_pool.py`
+- `application/flashsale/order-service/app/adapters/order_postgres_repository.py`
+- `application/flashsale/order-service/app/adapters/terminalization_task_postgres_repository.py`
+- `application/flashsale/order-service/app/adapters/order_postgres_unit_of_work.py`
+- `application/flashsale/product-service/app/db_pool.py`
+- `application/flashsale/product-service/app/locking/inventory.py`
+- `application/flashsale/product-service/app/repositories.py`
+- `application/flashsale/user-service/app/db_pool.py`
+- `application/flashsale/user-service/app/repositories.py`
 - `charts/flashsales/templates/order-deployment.yaml`
 - `charts/flashsales/templates/order-worker-deployment.yaml`
 - `charts/flashsales/templates/service-configmaps.yaml`
