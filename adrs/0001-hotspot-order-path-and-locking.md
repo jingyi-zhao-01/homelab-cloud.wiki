@@ -66,10 +66,35 @@ Trade-offs:
 - pessimistic locking may reduce peak throughput in low-conflict scenarios compared with a well-behaved optimistic path
 - this change does not by itself solve every latency problem in the synchronous order flow
 
+## Observability Follow-up
+
+Later slow-trace work showed that even after the hotspot path was shortened, the dominant latency could still sit inside `product-service reserve`.
+
+To make that path diagnosable, the optimistic reservation flow now emits stage-level spans and logs for:
+
+1. connection acquire
+2. stock update
+3. reservation insert
+4. commit
+5. stock read after conflict
+
+It also emits an attempt-level summary with:
+
+- `retry_index`
+- `connection_acquire_ms`
+- `update_ms`
+- `reservation_insert_ms`
+- `commit_ms`
+- `total_attempt_ms`
+
+This follow-up does not change the ADR decision. It makes the hotspot path observable enough to distinguish DB pool wait, slow stock update, slow reservation persistence, slow commit, and optimistic retry churn in Grafana traces and logs.
+
 ## Related Changes
 
 - `application/flashsale/order-service/app/service.py`
+- `application/flashsale/product-service/app/locking/inventory.py`
 - `application/flashsale/product-service/app/models.py`
 - `application/flashsale/product-service/app/repositories.py`
 - `application/flashsale/product-service/app/in_memory_repository.py`
+- `application/flashsale/product-service/tests/unit/test_reserve_observability.py`
 - `charts/flashsales/values.yaml`
