@@ -45,5 +45,5 @@ That combination made the trace look like a long service chain, when the dominan
 ## Follow-up update
 
 - Switched the Helm defaults for `inventoryLockMode` to `optimistic` after confirming the current pessimistic reserve path still exposes lock-wait tail latency in trace logs.
-- Added a repo-level rule in `AGENT.md` that flashsale changes should be mirrored in `docs/wiki`, and that ADRs should be mirrored into `docs/wiki/adrs`.
+- Added a repo-level rule in `AGENT.md` that flashsale changes should be mirrored in `wiki`, and that ADRs should be mirrored into `wiki/adrs`.
 - Added a wiki harness page plus ADR mirrors so the wiki can act as the operational narrative for both changes and architecture decisions.
